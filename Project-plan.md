@@ -30,10 +30,15 @@ If time allows, the following extra analyses will also be performed:
 * Genome assembly with Illumina and Nanopore reads, utilizing the software _Spades_ with the run-time of 2 hours
 * Assembly evaluation using additional methods using the softwares _MUMmerplot_ (run-time < 5 minutes) and _BCFtools_ (run-time: 90 minutes)
 
-### What is the time frame for your project? Can you define some time checkpoints for
-when you should have finished certain analyses? When do you need to have finished running all the softwares so you can start to analyze the data?
+### What is the time frame for your project? Can you define some time checkpoints for when you should have finished certain analyses? When do you need to have finished running all the softwares so you can start to analyze the data?
 
 XXX
 
 ### How will you organize your data?
+The data will be organized loosely based on the system proposed in A Quick Guide to Organizing Computational Biology Projects (Nobel WS, 2009) and will be stored on GitHub. The repository will contain four folders: Code, Data, Intermediate & Scratch. The contents of each folder are described in the table below:
+
+<img width="467" alt="Skärmavbild 2022-03-28 kl  19 54 10" src="https://user-images.githubusercontent.com/98013827/160457853-12d9285c-7f59-4cef-9955-83f014113289.png">
+
+All other documentation procured through this project will be found on pages in this wiki. The contents of each individual page is found below:
+<img width="475" alt="Skärmavbild 2022-03-28 kl  19 59 59" src="https://user-images.githubusercontent.com/98013827/160458807-e813776f-ce3e-475b-ba8c-e308a279e268.png">
 
