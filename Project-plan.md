@@ -1,4 +1,4 @@
-# Paper 1
+# RNA-seq and Tn-seq reveal fitness determinants of vancomycin-resistant Enterococcus faecium during growth in human serum (Zhang et. al, 2017)
 
 ### What is the aim of your project? What question(s) do you want to answer with your research?
 
