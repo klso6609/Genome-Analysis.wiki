@@ -39,6 +39,8 @@ The data will be organized loosely based on the system proposed in A Quick Guide
 
 <img width="467" alt="Skärmavbild 2022-03-28 kl  19 54 10" src="https://user-images.githubusercontent.com/98013827/160457853-12d9285c-7f59-4cef-9955-83f014113289.png">
 
-All other documentation procured through this project will be found on pages in this wiki. The contents of each individual page is found below:
+
+All other documentation procured through this project will be found on pages in this wiki. The contents of each individual page are found below:
+
 <img width="475" alt="Skärmavbild 2022-03-28 kl  19 59 59" src="https://user-images.githubusercontent.com/98013827/160458807-e813776f-ce3e-475b-ba8c-e308a279e268.png">
 
