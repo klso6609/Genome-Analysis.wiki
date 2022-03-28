@@ -4,14 +4,29 @@
 
 The aim of this project is to identify which genes contribute to E. faecium sustaining life in human serum. This will be obtained by utilizing the data from the paper RNA-seq and Tn-seq reveal fitness determinants of vancomycin-resistant Enterococcus faecium during growth in human serum (Zhang et. al, 2017).  The importance of each gene identified through this analysis regarding this ability will also be looked at. 
 
-### What type of analyses will you perform in order to answer these questions? And in which order? Which softwares will you use? Are there any time bottlenecks? If so,can you identify any analyses that will require longer times?
+### What type of analyses will you perform in order to answer these questions? And in which order? Which softwares will you use? Are there any time bottlenecks? If so, can you identify any analyses that will require longer times?
 
-Initially, one must perform preprocessing of the reads which entail a quality check for PacBio reads. Quality check will be performed using Inside Canu, which is the software which will later be utilized for genome assembly. Following this step, is genome assembly in which the software utilized Canu and the estimated running time for the analysis is 4,5 hours. This is followed by assembly evaluation and structural and functional annotation. The assembly evaluation be performed using the software Quast and is estimated to take 15 minutes, and the following annotation will be performed using Prokka, estimated to take five minutes. The RNA-seq reads from the study will then be aligned against the assembled genome. Depending on the data used in this analysis step, the estimated time for the analysis varies – 30 minutes for paired-end reads, around 10 minutes for single reads. However, both data utilize the same software, BWA.  Lastly, differential expression analysis between rich medium and heat-inactivated serum conditions will be evaluated. As in the previous step, the analysis time varies depending on data type – 2-7 hours for paired-end reads, around 10 minutes for single reads. For both data types, Htseq is used. In this analysis however, paired-end reads will be utilized. This step is followed by plotting the information given in the previous step, this is performed using Deseq2. The run-time for this step is variable. Once the genome is assembled, it is also possible to perform a synteny comparison with a closely related genome, which will be performed using BLAST. The run-time here is also variable. A quicker overview of this plan, with according inputs and outputs and run-times is found below:
+The analyses performed in this project are presented below in the order they will be performed, with a flow-chart visualizing the process. 
+
+1. Preprocessing: consists of a quality check in the case of PacBio reads. Quality check will be performed within _Canu_, which is the software which will later be utilized for genome assembly.
+
+2. Genome assembly: the software utilized is _Canu_ and the estimated running time for the analysis is 4,5 hours. To clarify, this time will signify the total run-time for both quality checking of the raw data and the genome assembly. As this step is among the larger steps within this project, this is considered one of the bottlenecks. 
+
+3. Assembly evaluation and structural and functional annotation: the assembly evaluation be performed using the software _Quast_ and is estimated to take 15 minutes, and the following annotation will be performed using _Prokka_, estimated to take five minutes. 
+
+4. RNA assembly: the RNA-seq reads from the study will then be aligned against the assembled genome. Depending on the data used in this analysis step, the estimated time for the analysis varies – 30 minutes for paired-end reads, around 10 minutes for single reads. However, both data utilize the same software, _BWA_. In this project, paired-end reads are intended to be used.   
+
+5. Differential expression analysis: this will be performed comparing the expression between rich medium and heat-inactivated serum conditions. As in the previous step, the analysis time varies depending on data type – 2-7 hours for paired-end reads, around 10 minutes for single reads. For both data types, _Htseq_ is used. In this project, paired-end reads are intended to be used and therefore this will be considered an additional bottleneck due to the vast amount of time possibly needed in this step.  
+
+6. This step is followed by plotting the information given in the previous step, this is performed using _Deseq2_. The run-time for this step is variable. 
+
+7. Once the genome is assembled, it is also possible to perform a synteny comparison with a closely related genome, which will be performed using _BLAST_. The run-time here is also variable. 
+
+The flow-chart of the project:
 
 <img width="879" alt="Skärmavbild 2022-03-28 kl  19 30 26" src="https://user-images.githubusercontent.com/98013827/160454295-d97b8e2d-5867-489b-912d-9418cdb07fda.png">
 
-
 If time allows, the following extra analyses will also be performed:
-* Genome assembly with Illumina and Nanopore reads, utilizing the software Spades with the run-time of 
+* Genome assembly with Illumina and Nanopore reads, utilizing the software Spades with the run-time of 2 hours
 * Assembly evaluation using additional methods using the softwares MUMmerplot (run-time < 5 minutes) and BCFtools (run-time: 90 minutes)
 
