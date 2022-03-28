@@ -11,3 +11,7 @@ Initially, one must perform preprocessing of the reads which entail a quality ch
 
 <img width="876" alt="Skärmavbild 2022-03-28 kl  16 26 27" src="https://user-images.githubusercontent.com/98013827/160420149-ec2d3cdc-9bda-4e97-b5bd-8f65d53eca54.png">
 
+If time allows, the following extra analyses will also be performed:
+* Genome assembly with Illumina and Nanopore reads, utilizing the software Spades with the run-time of 
+* Assembly evaluation using additional methods using the softwares MUMmerplot (run-time < 5 minutes) and BCFtools (run-time: 90 minutes)
+
