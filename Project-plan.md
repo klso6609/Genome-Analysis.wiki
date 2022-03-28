@@ -27,6 +27,13 @@ The flow-chart of the project:
 <img width="879" alt="Skärmavbild 2022-03-28 kl  19 30 26" src="https://user-images.githubusercontent.com/98013827/160454295-d97b8e2d-5867-489b-912d-9418cdb07fda.png">
 
 If time allows, the following extra analyses will also be performed:
-* Genome assembly with Illumina and Nanopore reads, utilizing the software Spades with the run-time of 2 hours
-* Assembly evaluation using additional methods using the softwares MUMmerplot (run-time < 5 minutes) and BCFtools (run-time: 90 minutes)
+* Genome assembly with Illumina and Nanopore reads, utilizing the software _Spades_ with the run-time of 2 hours
+* Assembly evaluation using additional methods using the softwares _MUMmerplot_ (run-time < 5 minutes) and _BCFtools_ (run-time: 90 minutes)
+
+### What is the time frame for your project? Can you define some time checkpoints for
+when you should have finished certain analyses? When do you need to have finished running all the softwares so you can start to analyze the data?
+
+XXX
+
+### How will you organize your data?
 
