@@ -18,9 +18,9 @@ The analyses performed in this project are presented below in the order they wil
 
 5. Differential expression analysis: this will be performed comparing the expression between rich medium and heat-inactivated serum conditions. As in the previous step, the analysis time varies depending on data type – 2-7 hours for paired-end reads, around 10 minutes for single reads. For both data types, _Htseq_ is used. In this project, paired-end reads are intended to be used and therefore this will be considered an additional bottleneck due to the vast amount of time possibly needed in this step.  
 
-6. This step is followed by plotting the information given in the previous step, this is performed using _Deseq2_. The run-time for this step is variable. 
+6. Differential expression plotting: this step is followed by plotting the information given in the previous step, this is performed using _Deseq2_. The run-time for this step is variable. 
 
-7. Once the genome is assembled, it is also possible to perform a synteny comparison with a closely related genome, which will be performed using _BLAST_. The run-time here is also variable. 
+7. Synteny comparison: this will be performed by comparing the assembled genome with a closely related genome and will be performed using _BLAST_. The run-time here is also variable. 
 
 The flow-chart of the project:
 
