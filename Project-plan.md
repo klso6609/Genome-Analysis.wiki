@@ -8,19 +8,19 @@ The aim of this project is to identify which genes contribute to E. faecium sust
 
 The analyses performed in this project are presented below in the order they will be performed, with a flow-chart visualizing the process. 
 
-1. Preprocessing: consists of a quality check in the case of PacBio reads. Quality check will be performed within _Canu_, which is the software which will later be utilized for genome assembly.
+1. **Preprocessing:** consists of a quality check in the case of PacBio reads. Quality check will be performed within _Canu_, which is the software which will later be utilized for genome assembly.
 
-2. Genome assembly: the software utilized is _Canu_ and the estimated running time for the analysis is 4,5 hours. To clarify, this time will signify the total run-time for both quality checking of the raw data and the genome assembly. As this step is among the larger steps within this project, this is considered one of the bottlenecks. 
+2. **Genome assembly:** the software utilized is _Canu_ and the estimated running time for the analysis is 4,5 hours. To clarify, this time will signify the total run-time for both quality checking of the raw data and the genome assembly. As this step is among the larger steps within this project, this is considered one of the bottlenecks. 
 
-3. Assembly evaluation and structural and functional annotation: the assembly evaluation be performed using the software _Quast_ and is estimated to take 15 minutes, and the following annotation will be performed using _Prokka_, estimated to take five minutes. 
+3. **Assembly evaluation and structural and functional annotation:** the assembly evaluation be performed using the software _Quast_ and is estimated to take 15 minutes, and the following annotation will be performed using _Prokka_, estimated to take five minutes. 
 
-4. RNA assembly: the RNA-seq reads from the study will then be aligned against the assembled genome. Depending on the data used in this analysis step, the estimated time for the analysis varies – 30 minutes for paired-end reads, around 10 minutes for single reads. However, both data utilize the same software, _BWA_. In this project, paired-end reads are intended to be used.   
+4. **RNA assembly:** the RNA-seq reads from the study will then be aligned against the assembled genome. Depending on the data used in this analysis step, the estimated time for the analysis varies – 30 minutes for paired-end reads, around 10 minutes for single reads. However, both data utilize the same software, _BWA_. In this project, paired-end reads are intended to be used.   
 
-5. Differential expression analysis: this will be performed comparing the expression between rich medium and heat-inactivated serum conditions. As in the previous step, the analysis time varies depending on data type – 2-7 hours for paired-end reads, around 10 minutes for single reads. For both data types, _Htseq_ is used. In this project, paired-end reads are intended to be used and therefore this will be considered an additional bottleneck due to the vast amount of time possibly needed in this step.  
+5. **Differential expression analysis:** this will be performed comparing the expression between rich medium and heat-inactivated serum conditions. As in the previous step, the analysis time varies depending on data type – 2-7 hours for paired-end reads, around 10 minutes for single reads. For both data types, _Htseq_ is used. In this project, paired-end reads are intended to be used and therefore this will be considered an additional bottleneck due to the vast amount of time possibly needed in this step.  
 
-6. Differential expression plotting: this step is followed by plotting the information given in the previous step, this is performed using _Deseq2_. The run-time for this step is variable. 
+6. **Differential expression plotting:** this step is followed by plotting the information given in the previous step, this is performed using _Deseq2_. The run-time for this step is variable. 
 
-7. Synteny comparison: this will be performed by comparing the assembled genome with a closely related genome and will be performed using _BLAST_. The run-time here is also variable. 
+7. **Synteny comparison:** this will be performed by comparing the assembled genome with a closely related genome and will be performed using _BLAST_. The run-time here is also variable. 
 
 The flow-chart of the project:
 
