@@ -34,6 +34,10 @@ If time allows, the following extra analyses will also be performed:
 
 XXX
 
+### What types of data will you be handling? How much space do you need in order to store the data? (You might not know that in advance but pay attention to this as you work and manage your available space!)
+
+XXX
+
 ### How will you organize your data?
 The data will be organized loosely based on the system proposed in A Quick Guide to Organizing Computational Biology Projects (Nobel WS, 2009) and will be stored on GitHub. The repository will contain four folders: Code, Data, Intermediate & Scratch. The contents of each folder are described in the table below:
 
