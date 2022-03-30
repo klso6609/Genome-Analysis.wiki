@@ -1,11 +1,11 @@
 # RNA-seq and Tn-seq reveal fitness determinants of vancomycin-resistant Enterococcus faecium during growth in human serum (Zhang et. al, 2017)
 
-###Project aim 
+### Project aim 
 What is the aim of your project? What question(s) do you want to answer with your research?
 
 The aim of this project is to identify which genes contribute to E. faecium sustaining life in human serum. This will be obtained by utilizing the data from the paper _RNA-seq and Tn-seq reveal fitness determinants of vancomycin-resistant Enterococcus faecium during growth in human serum_ (Zhang _et. al_, 2017).  The importance of each gene identified through this analysis regarding this ability will also be looked at. 
 
-###Analyses 
+### Analyses 
 What type of analyses will you perform in order to answer these questions? And in which order? Which softwares will you use? Are there any time bottlenecks? If so, can you identify any analyses that will require longer times?
 
 The analyses performed in this project are presented below in the order they will be performed, with a flow-chart visualizing the process. 
@@ -43,7 +43,7 @@ If time allows, the following extra analyses will also be performed:
 * Genome assembly with Illumina and Nanopore reads, utilizing the software _Spades_ with the run-time of 2 hours
 * Assembly evaluation using additional methods using the softwares _MUMmerplot_ (run-time < 5 minutes) and _BCFtools_ (run-time: 90 minutes)
 
-###Time frame
+### Time frame
 What is the time frame for your project? Can you define some time checkpoints for when you should have finished certain analyses? When do you need to have finished running all the softwares so you can start to analyze the data?
 
 The project spans from March 29th to May 11th and is comprised of the following deadlines:
