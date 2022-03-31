@@ -1,7 +1,27 @@
+### Answers to Questions
 * What is the structure of a FASTQ file?
+
+FASTQ format is a text-based format, where both sequence letter and quality score are each encoded with a single ASCII character. The file format uses 4 lines per sequence:
+
+**Line 1:** begins with a '@' character and is followed by a sequence identifier and an optional description
+
+**Line 2:** raw sequence letters
+
+**Line 3:** begins with a '+' character and may be followed by the same sequence identifier and description as in line 1
+
+**Line 4:** encodes the quality values for the sequence, with the same number of characters as bases in the sequence
+
 * How is the quality of the data stored in the FASTQ files? How are paired reads identified?
+
+The quality of the data is stored in line 4 of the file, encoded through ASCII characters. Information about if the sequence is paired or single can be found in line 1. If the line ends with /1 it is single, and if it ends with /2 it is paired. 
+
 * How is the quality of your data?
+
+XXX
+
 * What can generate the issues you observe in your data? Can these cause any problems during subsequent analyses?
+
+XXX
 
 ### Pre-trimming FASTQC results for forward read
 <img width="678" alt="Skärmavbild 2022-03-31 kl  08 29 05" src="https://user-images.githubusercontent.com/98013827/160990579-b63ef28f-4352-4826-8973-6396055feb8b.png">
