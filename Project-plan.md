@@ -19,13 +19,13 @@ The analyses performed in this project are presented below in the order they wil
 
 5. **Assembly evaluation and structural and functional annotation:** the assembly evaluation be performed using the software _Quast_ and is estimated to take 15 minutes, and the following annotation will be performed using _Prokka_, estimated to take five minutes. 
 
-6. **RNA assembly:** the RNA-seq reads from the study will then be aligned against the assembled genome. Depending on the data used in this analysis step, the estimated time for the analysis varies – 30 minutes for paired-end reads, around 10 minutes for single reads. However, both data utilize the same software, _BWA_. In this project, paired-end reads are intended to be used.   
+6. **RNA mapping:** the RNA-seq reads from the study will then be aligned against the assembled genome. Depending on the data used in this analysis step, the estimated time for the analysis varies – 30 minutes for paired-end reads, around 10 minutes for single reads. However, both data utilize the same software, _BWA_. In this project, paired-end reads are intended to be used.   
 
-7. **Differential expression analysis:** this will be performed comparing the expression between rich medium and heat-inactivated serum conditions. As in the previous step, the analysis time varies depending on data type – 2-7 hours for paired-end reads, around 10 minutes for single reads. For both data types, _Htseq_ is used. In this project, paired-end reads are intended to be used and therefore this will be considered an additional bottleneck due to the vast amount of time possibly needed in this step.  
+7. **Differential expression analysis:** this will be performed comparing the expression between rich medium and heat-inactivated serum conditions. As in the previous step, the analysis time varies depending on data type – 2-7 hours for paired-end reads, around 10 minutes for single reads. For both data types, _Htseq_ is used, which counts the mapped RNA reads to the assembled genome at different sites. In this project, paired-end reads are intended to be used and therefore this will be considered an additional bottleneck due to the vast amount of time possibly needed in this step.  
 
-8. **Differential expression plotting:** this step is followed by plotting the information given in the previous step, this is performed using _Deseq2_. The run-time for this step is variable, but due to the need of writing code in this step, it is presumed to be an additional bottleneck in this project
+8. **Differential expression plotting:** this step is followed by plotting the information given in the previous step, this is performed using _Deseq2_. _Deseq2_ takes the count files generated through _Htseq_ and give up- and down-regulation information of the genes in the different conditions given. The run-time for this step is variable, but due to the need of writing code in this step, it is presumed to be an additional bottleneck in this project
 
-9. **Synteny comparison:** this will be performed by comparing the assembled genome with a closely related genome and will be performed using _Nucleotide BLAST_. The run-time here is also variable. 
+9. **Synteny comparison:** this will be performed by comparing the assembled genome with a closely related genome and will be performed using _Nucleotide BLAST_. These results are later visualized using ACT. The run-time here is also variable. 
 
 The flow-chart of the project:
 
@@ -55,8 +55,7 @@ What types of data will you be handling? How much space do you need in order to 
 
 DNA and RNA sequence data will be used as raw data, and where each of these data types are used is clarified. The data types from each analysis, both input and output, is found in the table below:
 
-<img width="470" alt="Skärmavbild 2022-03-29 kl  11 27 53" src="https://user-images.githubusercontent.com/98013827/160580484-d7b2f219-cc27-4e8f-a547-731838cd5f58.png">
-
+<img width="468" alt="Skärmavbild 2022-04-08 kl  13 24 06" src="https://user-images.githubusercontent.com/98013827/162426385-47eda419-6506-405b-9eb1-f38b78dc05ce.png">
 
 ### Data organization 
 How will you organize your data?
