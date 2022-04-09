@@ -1,4 +1,4 @@
-### March 30th - Canu, FASTQC, Trimmomatic(issues)
+### March 30th - Canu, FASTQC, Trimmomatic (issues with Trimmomatic)
 
 Today we initiated Canu, and we are currently waiting for the results from the batch. We also successfully used FASTQC to receive the quality scores for the Illumina reads, the results visual results of which will soon be uploaded to enable reading. The most difficult part of today was getting Trimmomatic to work, where we first had some issues understanding the input and output files needed and also the different necessary parameters.  After these issues were resolved, we could not get the code to work. Anna has so graciously agreed to read our code and help us. Next entry we will hopefully understand what went wrong and learn from it. 
 
