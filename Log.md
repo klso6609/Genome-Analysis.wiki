@@ -7,3 +7,6 @@ Today we finally got Trimmomatic to work, it turns out that there was not enough
 
 ### April 19th - Trimmomatic, BWA, FASTQC, SPAdes
 Today I revisited the FASTQC files that were generated during the last session only to have found that the results were blank. I redid Trimmomatic and removed the minlen portion of the code and reran FASTQC to find that I got good results this time. I then initiated running the BWA code, which worked, but I got error messages about space saving and have begun rewriting the code to convert it directly into bai files instead. Hopefully this will solve this problem. While BWA was running, I started working a bit with SPAdes. I haven't entirely figured out how it works, but I hope that with some time this task shouldn't be all that difficult. 
+
+### April 21st - SPAdes, BWA, HTSeq
+Today I got SPAdes to work and got my results from the analysis, which actually looked nice, and the same applies to BWA. I also got HTSeq to work. So all in all, everything worked quite smoothly!
