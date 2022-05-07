@@ -13,3 +13,6 @@ Today I got SPAdes to work and got my results from the analysis, which actually 
 
 ### May 3rd - DESeq2
 Today I only worked with getting DESeq2 to work, which turned out to be quite difficult. I started by using my two generated files from HTSeq (BH and Serum) and tried really hard to get the code to work with this input. However I always got an error message, no matter how much I changed the input. By the end of the session, I started cutting the files into 3 files each (one for each replicate) and hopefully this will work better. 
+
+### May 7th - DESeq 2
+It turns out that splitting the files into 3 files each did not work, what I however found out was the following: "And given that the underscores won't pass R's make.names filter, you might now have [...] as the column name." Through gaining this information, I changed the names of my sample files so they did not contain underscores, and suddenly the script worked perfectly!
